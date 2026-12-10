@@ -1,0 +1,9 @@
+{
+  "name": "Thuma Mina — Need it done, get it done!",
+  "short_name": "Thuma Mina",
+  "start_url": "thuma-mina.html",
+  "display": "standalone",
+  "background_color": "#166534",
+  "theme_color": "#166534",
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png" }]
+}
